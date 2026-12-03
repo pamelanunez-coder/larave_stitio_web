@@ -1,0 +1,32 @@
+[
+  {
+    "grupo_alfa": "Grupo A",
+    "nombre": "Universidad",
+    "apellido": "Playa ancha",
+    "ciudad": "Valparaiso"
+  },
+  {
+    "grupo_alfa": "Grupo B",
+    "nombre": "Daniel",
+    "apellido": "Riquelme",
+    "ciudad": "Valparaiso"
+  },
+  {
+    "grupo_alfa": "Grupo C",
+    "nombre": "Gabriel",
+    "apellido": "Vega",
+    "ciudad": "Viña del mar"
+  },
+  {
+    "grupo_alfa": "Grupo A",
+    "nombre": "Roberto",
+    "apellido": "Lopez",
+    "ciudad": "Coquimbo"
+  },
+  {
+    "grupo_alfa": "Grupo B",
+    "nombre": "Benjamin",
+    "apellido": "Garcia",
+    "ciudad": "Limache"
+  }
+]
